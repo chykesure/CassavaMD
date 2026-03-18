@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "CassavaMD",
+    "loading": "Nwo...",
+    "error": "Aṣiṣe",
+    "success": "Aṣeyọri",
+    "cancel": "Pa",
+    "confirm": "Jẹrisi",
+    "save": "Fi pamọ",
+    "delete": "Paarẹ",
+    "back": "Pada",
+    "next": "Eyi t'o kàn",
+    "skip": "Fo",
+    "getStarted": "Bẹrẹ",
+    "continue": "Tesiwaju",
+    "tryAgain": "Gbiyanju lẹẹkansi",
+    "close": "Ti"
+  },
+  "onboarding": {
+    "welcome": "Kaabo si CassavaMD",
+    "welcomeDesc": "Wa aisan gbagbo ni kikan pẹlu fọnraniyẹ rẹ",
+    "feature1Title": "Wiwa Kikan",
+    "feature1Desc": "Ya awọ egbò gbagbo ki o gba idanimọ aisan ni kikan",
+    "feature2Title": "Iṣẹ Laisi Intaneti",
+    "feature2Desc": "Aisi intaneti - AI n ṣiṣẹ taara lori fọnraniyẹ rẹ",
+    "feature3Title": "Imọran Awọn Alakọbẹrẹ",
+    "feature3Desc": "Gba awọn imọran itọju lati ọdọ awọn alakọbẹrẹ agbe",
+    "feature4Title": "Itan Wiwa",
+    "feature4Desc": "Fi awọn igbasilẹ gbogbo awọn wiwa ilera ọgbin rẹ"
+  },
+  "home": {
+    "greeting": "Kaabo, Agbe!",
+    "greetingDesc": "Kini oun agbin rẹ loni?",
+    "scanNow": "Wa Ogbin",
+    "scanNowDesc": "Ya awọ lati wa aisan",
+    "history": "Itan Wiwa",
+    "historyDesc": "Wo awọn wiwa to kọja",
+    "tips": "Awọn Imọran Agbe",
+    "tipsDesc": "Kọ ọna to dara julọ",
+    "recentScans": "Awọn Wiwa Titun",
+    "noScans": "Aisi wiwa si",
+    "noScansDesc": "Bẹrẹ nipa wiwa ogbin gbagbo akọkọ rẹ"
+  },
+  "camera": {
+    "title": "Wa Ogbin",
+    "instructions": "Fi kamera rẹ si egbò gbagbo",
+    "instructionsDetail": "Ri dandan pe ina n ṣe si egbò naa daradara ki o si kun awọ naa",
+    "takePhoto": "Ya Awọ",
+    "gallery": "Galeri",
+    "flash": "Ina",
+    "permissionTitle": "A Nilo Iyọnda Kamera",
+    "permissionDesc": "Jọwọ fun iyọnda kamera lati wa awọn ọgbin",
+    "grantPermission": "Fun Iyọnda"
+  },
+  "analyzing": {
+    "title": "N Wiwa",
+    "desc": "AI wa n wo egbò gbagbo rẹ...",
+    "processing": "N ṣe awọ...",
+    "detecting": "N wa aisan...",
+    "almostDone": "A sun mọ..."
+  },
+  "result": {
+    "title": "Esi Wiwa",
+    "healthy": "Ogbin Alara",
+    "healthyDesc": "Ogbin gbagbo rẹ ko ni aisan",
+    "disease": "A Wa Aisan",
+    "confidence": "Igbẹkẹle",
+    "symptoms": "Awọn Aami",
+    "treatment": "Awọn Imọran Itọju",
+    "severity": "Ipa",
+    "scanAnother": "Wa Omiran",
+    "saveResult": "Fi Pamọ",
+    "shareResult": "Pin Esi",
+    "learnMore": "Kọ Esiwaju"
+  },
+  "history": {
+    "title": "Itan Wiwa",
+    "noHistory": "Aisi itan wiwa",
+    "noHistoryDesc": "Awọn ogbin ti o wa yoo han nibi",
+    "deleteTitle": "Paarẹ Wiwa?",
+    "deleteDesc": "Iṣẹ yii ko le pada",
+    "clearAll": "Paarẹ Gbogbo",
+    "filter": "Yan",
+    "sortNewest": "Titun Akọkọ",
+    "sortOldest": "Atijọ Akọkọ"
+  },
+  "settings": {
+    "title": "Eto",
+    "language": "Ede",
+    "languageDesc": "Yan ede ti o fẹran",
+    "notifications": "Ikilọ",
+    "notificationsDesc": "Fi imọran wiwa sii",
+    "about": "Nipa",
+    "aboutDesc": "Version app ati alaye",
+    "help": "Iranlọwọ ati Atileyin",
+    "helpDesc": "Gba iranlọwọ lilo app",
+    "privacy": "Ilana Ibanisọrọ",
+    "terms": "Awọn Ofin Iṣẹ",
+    "version": "Version",
+    "languages": {
+      "en": "Gẹẹsi",
+      "ha": "Hausa",
+      "yo": "Yoruba"
+    }
+  },
+  "diseases": {
+    "cmd": "Aisan Mosaic Gbagbo",
+    "cbsd": "Aisan Brown Streak Gbagbo",
+    "cgm": "Green Mottle Gbagbo",
+    "cbb": "Aisan Bacterial Blight Gbagbo",
+    "healthy": "Alara"
+  }
+}

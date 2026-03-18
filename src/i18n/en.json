@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "CassavaMD",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "skip": "Skip",
+    "getStarted": "Get Started",
+    "continue": "Continue",
+    "tryAgain": "Try Again",
+    "close": "Close"
+  },
+  "onboarding": {
+    "welcome": "Welcome to CassavaMD",
+    "welcomeDesc": "Detect cassava diseases instantly using your smartphone camera",
+    "feature1Title": "Instant Detection",
+    "feature1Desc": "Take a photo of your cassava leaf and get instant disease diagnosis",
+    "feature2Title": "Works Offline",
+    "feature2Desc": "No internet needed - the AI works directly on your phone",
+    "feature3Title": "Expert Advice",
+    "feature3Desc": "Get treatment recommendations from agricultural experts",
+    "feature4Title": "Track History",
+    "feature4Desc": "Keep records of all your plant health scans"
+  },
+  "home": {
+    "greeting": "Hello, Farmer!",
+    "greetingDesc": "How are your crops today?",
+    "scanNow": "Scan Plant",
+    "scanNowDesc": "Take a photo to detect diseases",
+    "history": "Scan History",
+    "historyDesc": "View your previous scans",
+    "tips": "Farming Tips",
+    "tipsDesc": "Learn best practices",
+    "recentScans": "Recent Scans",
+    "noScans": "No scans yet",
+    "noScansDesc": "Start by scanning your first cassava plant"
+  },
+  "camera": {
+    "title": "Scan Plant",
+    "instructions": "Point your camera at a cassava leaf",
+    "instructionsDetail": "Make sure the leaf is well-lit and fills most of the frame",
+    "takePhoto": "Take Photo",
+    "gallery": "Gallery",
+    "flash": "Flash",
+    "permissionTitle": "Camera Permission Required",
+    "permissionDesc": "Please allow camera access to scan plants",
+    "grantPermission": "Grant Permission"
+  },
+  "analyzing": {
+    "title": "Analyzing",
+    "desc": "Our AI is examining your cassava leaf...",
+    "processing": "Processing image...",
+    "detecting": "Detecting diseases...",
+    "almostDone": "Almost done..."
+  },
+  "result": {
+    "title": "Analysis Result",
+    "healthy": "Healthy Plant",
+    "healthyDesc": "Your cassava plant shows no signs of disease",
+    "disease": "Disease Detected",
+    "confidence": "Confidence",
+    "symptoms": "Symptoms",
+    "treatment": "Treatment Recommendations",
+    "severity": "Severity",
+    "scanAnother": "Scan Another",
+    "saveResult": "Save to History",
+    "shareResult": "Share Result",
+    "learnMore": "Learn More"
+  },
+  "history": {
+    "title": "Scan History",
+    "noHistory": "No scan history",
+    "noHistoryDesc": "Your scanned plants will appear here",
+    "deleteTitle": "Delete Scan?",
+    "deleteDesc": "This action cannot be undone",
+    "clearAll": "Clear All",
+    "filter": "Filter",
+    "sortNewest": "Newest First",
+    "sortOldest": "Oldest First"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "languageDesc": "Choose your preferred language",
+    "notifications": "Notifications",
+    "notificationsDesc": "Enable scan reminders",
+    "about": "About",
+    "aboutDesc": "App version and information",
+    "help": "Help & Support",
+    "helpDesc": "Get help using the app",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "version": "Version",
+    "languages": {
+      "en": "English",
+      "ha": "Hausa",
+      "yo": "Yoruba"
+    }
+  },
+  "diseases": {
+    "cmd": "Cassava Mosaic Disease",
+    "cbsd": "Cassava Brown Streak Disease",
+    "cgm": "Cassava Green Mottle",
+    "cbb": "Cassava Bacterial Blight",
+    "healthy": "Healthy"
+  }
+}

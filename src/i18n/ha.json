@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "CassavaMD",
+    "loading": "Ana loda...",
+    "error": "Kuskure",
+    "success": "Nasara",
+    "cancel": "Soke",
+    "confirm": "Tabbatar",
+    "save": "Ajiye",
+    "delete": "Goge",
+    "back": "Baya",
+    "next": "Na gaba",
+    "skip": "Tsallake",
+    "getStarted": "Fara",
+    "continue": "Ci gaba",
+    "tryAgain": "Ka sake gwadawa",
+    "close": "Rufe"
+  },
+  "onboarding": {
+    "welcome": "Barka da zuwa CassavaMD",
+    "welcomeDesc": "Gano cutukan rogo nan da nan ta amfani da wayar ka",
+    "feature1Title": "Gano Nan Take",
+    "feature1Desc": "Ka dauki hoton ganyen rogo ka samu ganewar cuta nan take",
+    "feature2Title": "Yi Aiki Ba Intanet Ba",
+    "feature2Desc": "Babu bukatar intanet - AI na aiki kai tsaye a wayar ka",
+    "feature3Title": "Shawarar Kwararru",
+    "feature3Desc": "Samu shawarwari game da jiyya daga kwararrun noma",
+    "feature4Title": "Tarihin Bincike",
+    "feature4Desc": "Ajiye bayanan duk binciken lafiyar tsire-tsiren ka"
+  },
+  "home": {
+    "greeting": "Sannu, Manomi!",
+    "greetingDesc": "Yaya amfanin gona nka yau?",
+    "scanNow": "Duba Shuka",
+    "scanNowDesc": "Dauki hoto don gano cutuka",
+    "history": "Tarihin Bincike",
+    "historyDesc": "Duba binciken da suka gabata",
+    "tips": "Shawarwari na Noma",
+    "tipsDesc": "Koyi hanyoyin da suka fi dacewa",
+    "recentScans": "Binciken Kwanan Nan",
+    "noScans": "Babu bincike har yanzu",
+    "noScansDesc": "Fara ta hanyar duba shukar rogo ta farko"
+  },
+  "camera": {
+    "title": "Duba Shuka",
+    "instructions": "Ka mayar da kyamarar ka zuwa ganyen rogo",
+    "instructionsDetail": "Tabbatar an haskaka ganyen sosai kuma ya cika mafi yawan hoton",
+    "takePhoto": "Dauki Hoto",
+    "gallery": "Galeri",
+    "flash": "Haske",
+    "permissionTitle": "Bukatar Izinin Kyamara",
+    "permissionDesc": "Da fatan ka ba da izinin kyamara don duba tsire-tsire",
+    "grantPermission": "Ba da Izini"
+  },
+  "analyzing": {
+    "title": "Ana Bincike",
+    "desc": "AI mu na duba ganyen rogo nka...",
+    "processing": "Ana sarrafa hoto...",
+    "detecting": "Ana gano cutuka...",
+    "almostDone": "Kusa gama..."
+  },
+  "result": {
+    "title": "Sakamakon Bincike",
+    "healthy": "Shuka Mai Lafiya",
+    "healthyDesc": "Shukar rogo nka ba ta da alamun cuta",
+    "disease": "An Gano Cutar",
+    "confidence": "Tabbataccen",
+    "symptoms": "Alamomi",
+    "treatment": "Shawarwari na Jiyya",
+    "severity": "Matsanancin",
+    "scanAnother": "Duba Wani",
+    "saveResult": "Ajiye a Tarihi",
+    "shareResult": "Raba Sakamako",
+    "learnMore": "Kara Koyo"
+  },
+  "history": {
+    "title": "Tarihin Bincike",
+    "noHistory": "Babu tarihin bincike",
+    "noHistoryDesc": "Tsire-tsiren da ka duba za su bayyana a nan",
+    "deleteTitle": "Goge Bincike?",
+    "deleteDesc": "Wannan aiki ba za a iya juyawa ba",
+    "clearAll": "Goge Duka",
+    "filter": "Tace",
+    "sortNewest": "Mafi Sabo Farko",
+    "sortOldest": "Mafi Tsoho Farko"
+  },
+  "settings": {
+    "title": "Saituna",
+    "language": "Yare",
+    "languageDesc": "Zaɓi yaren da kka fi so",
+    "notifications": "Sanarwa",
+    "notificationsDesc": "Kunna tunatarwar bincike",
+    "about": "Game da",
+    "aboutDesc": "Sigar app da bayanai",
+    "help": "Taimako da Tallafi",
+    "helpDesc": "Samu taimako wajen amfani da app",
+    "privacy": "Manufar Sirri",
+    "terms": "Sharuɗɗan Sabis",
+    "version": "Sigar",
+    "languages": {
+      "en": "Turanci",
+      "ha": "Hausa",
+      "yo": "Yarbawa"
+    }
+  },
+  "diseases": {
+    "cmd": "Cutar Mosaic na Rogo",
+    "cbsd": "Cutar Brown Streak na Rogo",
+    "cgm": "Green Mottle na Rogo",
+    "cbb": "Cutar Bacterial Blight na Rogo",
+    "healthy": "Lafiya"
+  }
+}
