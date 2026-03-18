@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "",
+    "name": "CassavaMD",
     "slug": "cassavamd",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,7 +20,14 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#1B5E20"
       },
-      "package": "com.cassavamd.app"
+      "package": "com.cassavamd.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET"
+      ]
     },
     "plugins": [
       [
@@ -29,7 +36,23 @@
           "cameraPermission": "Allow CassavaMD to access your camera to take photos of cassava leaves for disease detection."
         }
       ],
-      "expo-file-system"
-    ]
+      "expo-file-system",
+      "expo-asset",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 35,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "35.0.0"
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5e4ff2ac-b1f1-45fa-8b6a-532f39d9134c"
+      }
+    }
   }
 }

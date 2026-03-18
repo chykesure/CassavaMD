@@ -26,6 +26,8 @@ import { bundleResourceIO } from '@tensorflow/tfjs-react-native';
 import * as ImageManipulator from 'expo-image-manipulator';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
+
+
 // ============================================================================
 // CONSTANTS
 // ============================================================================
@@ -669,7 +671,8 @@ const ConfirmImageScreen = ({ route, navigation }: { route: any; navigation: any
 // ============================================================================
 // TENSORFLOW.JS MODEL SERVICE - UPDATED VERSION
 // ============================================================================
-import * as FileSystem from 'expo-file-system';
+//import * as FileSystem from 'expo-file-system';
+import * as FileSystem from 'expo-file-system/legacy';
 import * as jpeg from 'jpeg-js';
 
 // Class mapping (matches training order)
@@ -772,7 +775,7 @@ const predictImage = async (imageUri: string): Promise<{ diseaseId: string; dise
     // Step 1: Read image as base64
     console.log('📥 Reading image file...');
     const imageData = await FileSystem.readAsStringAsync(manipulated.uri, {
-      encoding: FileSystem.EncodingType.Base64,
+      encoding: 'base64', // Works in every version of Expo
     });
     console.log(`⏱️ Read done: ${Date.now() - startTime}ms, size: ${imageData.length} chars`);
 
